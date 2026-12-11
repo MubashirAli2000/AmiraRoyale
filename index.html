@@ -2,6 +2,10 @@
 <meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0" name="viewport">
 <title>Amira Royale — Luxury Hair Extensions, Wigs &amp; Lash Studio</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <link href="https://fonts.googleapis.com" rel="preconnect">
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
@@ -336,14 +340,14 @@
 /* Tablet + mobile: content zone on top (vertically centered), photo zone anchored to the hero bottom */
 @media (max-width: 1023px) {
   .hero-slide { display: flex; flex-direction: column; padding-top: var(--nav-h); }
-  .hero-slide .hero-text-layer { position: relative; inset: auto; height: auto; flex: 1 0 auto; order: 1; display: flex; flex-direction: column; justify-content: center; padding: 20px 32px 28px; z-index: 3; }
-  .hero-text-col { padding-left: 0; padding-right: 0; max-width: 100%; }
-  .hero-slide .hero-pic { position: relative; inset: auto; flex: 0 1 56%; order: 2; min-height: 200px; width: 100%; overflow: hidden; }
+  .hero-slide .hero-text-layer { position: relative; inset: auto; height: auto; flex: 1 0 auto; order: 1; display: flex; flex-direction: column; justify-content: center; padding: clamp(32px, 7vh, 72px) 32px 20px; z-index: 3; }
+  .hero-slide .hero-text-col { padding: 0; max-width: 100%; }
+  .hero-slide .hero-pic { position: relative; inset: auto; flex: 0 1 60%; order: 2; min-height: 200px; width: 100%; overflow: hidden; }
   .hero-slide .hero-pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center top; transform-origin: center bottom;
-    -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 48px); mask-image: linear-gradient(to bottom, transparent 0, #000 48px); }
-  .hero-slide[data-slide="0"] { background: #E8D0CC; }
-  .hero-slide[data-slide="1"] { background: #EDD2D1; }
-  .hero-slide[data-slide="2"] { background: #E9CEC9; }
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 24px); mask-image: linear-gradient(to bottom, transparent 0, #000 24px); }
+  .hero-slide[data-slide="0"] { background: #EAD2CD; }
+  .hero-slide[data-slide="1"] { background: #EDD3D1; }
+  .hero-slide[data-slide="2"] { background: #E9CFC9; }
   .hero-slide .hero-anim-4 { display: grid; grid-template-columns: auto auto; gap: 12px; justify-content: start; }
   .hero-slide .hero-anim-4 > a:nth-child(2) { display: none !important; }
   .hero-slide .hero-anim-4 > a:nth-child(1), .hero-slide .hero-anim-4 > a:nth-child(3) { height: 48px; border-radius: 999px; white-space: nowrap; display: inline-flex !important; align-items: center; justify-content: center; }
@@ -353,11 +357,11 @@
   .hero-controls .hero-dot { width: 8px; height: 8px; }
 }
 @media (max-width: 767px) {
-  .hero-slide .hero-text-layer { padding: 16px 20px 24px; }
-  .hero-slide .hero-pic { flex-basis: 54%; min-height: 180px; }
-  .hero-slide[data-slide="0"] { background: #E8D0CC; }
-  .hero-slide[data-slide="1"] { background: #ECD1D0; }
-  .hero-slide[data-slide="2"] { background: #E7CCC8; }
+  .hero-slide .hero-text-layer { padding: clamp(28px, 7vh, 60px) 20px 14px; }
+  .hero-slide .hero-pic { flex-basis: 58%; min-height: 200px; }
+  .hero-slide[data-slide="0"] { background: #EAD2CD; }
+  .hero-slide[data-slide="1"] { background: #EDD1D0; }
+  .hero-slide[data-slide="2"] { background: #E9CEC8; }
   .hero-slide .hero-anim-4 { grid-template-columns: 1fr 1fr; gap: 10px; }
   .hero-slide .hero-anim-4 > a:nth-child(1), .hero-slide .hero-anim-4 > a:nth-child(3) { height: 44px; padding-left: 12px; padding-right: 12px; }
 }
